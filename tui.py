@@ -318,7 +318,6 @@ class PrometheusApp(App):
     }
 
     MessageWidget.assistant.working {
-        background: $warning-darken-3;
         border: thick $warning;
     }
 
