@@ -21,6 +21,7 @@ from .config import (
     CLAUDE_DEFAULT_MODELS,
     CONTEXT7_API_KEY,
     FIRECRAWL_API_KEY,
+    PROJECT_ROOT,
 )
 from . import storage
 
@@ -55,6 +56,7 @@ def _build_options(series_id: str) -> ClaudeAgentOptions:
         raise RuntimeError("ANTHROPIC_API_KEY is not set for Claude CLI")
 
     workspace = storage.series_workspace(series_id)
+    project_root = PROJECT_ROOT
 
     env_vars = {"ANTHROPIC_API_KEY": CLAUDE_API_KEY}
     if CLAUDE_AUTH_TOKEN:
@@ -66,8 +68,9 @@ def _build_options(series_id: str) -> ClaudeAgentOptions:
             env_vars[key] = value
 
     return ClaudeAgentOptions(
-        cwd=workspace.parent,  # Set to project directory containing .claude/skills/
-        setting_sources=["user", "project"],  # Load skills from filesystem
+        cwd=project_root,
+        add_dirs=[workspace],
+        setting_sources=["user", "project"],
         mcp_servers={
             "firecrawl": {
                 "command": "npx",
