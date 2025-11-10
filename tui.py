@@ -31,13 +31,16 @@ class MessageWidget(Static):
         super().__init__(**kwargs)
         self.role = role
         self.content_text = content
+        # Add role-specific classes
+        if role == "assistant":
+            self.add_class("assistant")
 
     def render(self) -> RenderableType:
         if self.role == "user":
             return f"[bold cyan]You:[/bold cyan] {self.content_text}"
         elif self.role == "assistant":
             # Render markdown for assistant responses
-            return Markdown(f"**Prometheus:** {self.content_text}")
+            return Markdown(f"**OpenEDU Agent:** {self.content_text}")
         else:
             return f"[dim]{self.content_text}[/dim]"
 
@@ -314,16 +317,16 @@ class PrometheusApp(App):
         border: solid $accent;
     }
 
+    MessageWidget.assistant.working {
+        background: $warning-darken-3;
+        border: thick $warning;
+    }
+
     #input-container {
         dock: bottom;
         height: auto;
         background: $panel;
         padding: 1 2;
-    }
-
-    #input-container.streaming {
-        background: $warning-darken-2;
-        border: thick $warning;
     }
 
     #input-field {
@@ -673,8 +676,12 @@ class PrometheusApp(App):
         status.set_class(False, "ready")
         status.set_class(True, "working")
 
-        container = self.query_one("#input-container", Horizontal)
-        container.set_class(True, "streaming")
+        # Apply working style to last assistant message
+        messages_container = self.query_one("#messages-container", MessagesContainer)
+        if messages_container.children:
+            last_msg = messages_container.children[-1]
+            if isinstance(last_msg, MessageWidget) and last_msg.role == "assistant":
+                last_msg.add_class("working")
 
     def set_status_ready(self):
         """Update UI to show agent is ready"""
@@ -683,8 +690,11 @@ class PrometheusApp(App):
         status.set_class(True, "ready")
         status.set_class(False, "working")
 
-        container = self.query_one("#input-container", Horizontal)
-        container.set_class(False, "streaming")
+        # Remove working style from all assistant messages
+        messages_container = self.query_one("#messages-container", MessagesContainer)
+        for widget in messages_container.query(MessageWidget):
+            if widget.role == "assistant":
+                widget.remove_class("working")
 
         input_field = self.query_one("#input-field", Input)
         input_field.disabled = False
