@@ -1,37 +1,37 @@
 [
   {
     "content": "Research Latin dance fundamentals and basic styles",
-    "status": "in_progress",
+    "status": "completed",
     "activeForm": "Researching Latin dance fundamentals and basic styles"
   },
   {
     "content": "Find video tutorials for major Latin dance styles",
-    "status": "pending",
+    "status": "completed",
     "activeForm": "Finding video tutorials for major Latin dance styles"
   },
   {
     "content": "Discover structured learning paths and courses",
-    "status": "pending",
+    "status": "completed",
     "activeForm": "Discovering structured learning paths and courses"
   },
   {
     "content": "Research music, rhythm, and cultural context",
-    "status": "pending",
+    "status": "completed",
     "activeForm": "Researching music, rhythm, and cultural context"
   },
   {
     "content": "Find practice resources and communities",
-    "status": "pending",
+    "status": "completed",
     "activeForm": "Finding practice resources and communities"
   },
   {
     "content": "Organize research into structured curriculum",
-    "status": "pending",
+    "status": "completed",
     "activeForm": "Organizing research into structured curriculum"
   },
   {
     "content": "Generate interactive learning website",
-    "status": "pending",
+    "status": "completed",
     "activeForm": "Generating interactive learning website"
   }
 ]

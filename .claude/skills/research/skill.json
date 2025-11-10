@@ -1,0 +1,14 @@
+{
+  "name": "research",
+  "version": "1.0.0",
+  "description": "Deep research specialist for discovering and evaluating high-quality educational resources",
+  "author": "Prometheus Team",
+  "tags": ["research", "education", "content-discovery"],
+  "tools_required": [
+    "mcp__firecrawl__firecrawl_search",
+    "mcp__firecrawl__firecrawl_scrape",
+    "mcp__web-search-prime__webSearchPrime",
+    "Write",
+    "Read"
+  ]
+}

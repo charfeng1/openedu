@@ -23,7 +23,6 @@ from .config import (
     FIRECRAWL_API_KEY,
 )
 from . import storage
-from .skills_loader import format_skills_for_system_prompt
 
 SEARCH_AGENT_NAME = "search-specialist"
 SEARCH_TOOL_PREFIXES = (
@@ -67,6 +66,8 @@ def _build_options(series_id: str) -> ClaudeAgentOptions:
             env_vars[key] = value
 
     return ClaudeAgentOptions(
+        cwd=workspace.parent,  # Set to project directory containing .claude/skills/
+        setting_sources=["user", "project"],  # Load skills from filesystem
         mcp_servers={
             "firecrawl": {
                 "command": "npx",
@@ -87,6 +88,7 @@ def _build_options(series_id: str) -> ClaudeAgentOptions:
             },
         },
         allowed_tools=[
+            "Skill",  # Enable skill tool
             "mcp__firecrawl",
             "mcp__context7",
             "mcp__web-search-prime",
@@ -125,7 +127,6 @@ def _build_options(series_id: str) -> ClaudeAgentOptions:
             "3. Mark tasks as in_progress when working on them, completed when done\n"
             "4. Update the todo list throughout the workflow so the user can track progress\n"
             "5. Use todos to organize parallel work and dependencies"
-            + format_skills_for_system_prompt()
         ),
         agents={
             SEARCH_AGENT_NAME: AgentDefinition(
@@ -163,7 +164,6 @@ def _build_options(series_id: str) -> ClaudeAgentOptions:
         },
         can_use_tool=restrict_tool_usage,
         env=env_vars,
-        cwd=str(workspace),
     )
 
 

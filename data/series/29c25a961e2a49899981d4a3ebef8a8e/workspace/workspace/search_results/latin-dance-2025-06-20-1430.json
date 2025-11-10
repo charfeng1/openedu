@@ -1,0 +1,233 @@
+{
+  "search_metadata": {
+    "topic": "Latin Dance",
+    "search_date": "2025-06-20",
+    "total_results": 42,
+    "search_queries": [
+      "Latin dance basics tutorial beginner guide",
+      "Latin dance styles comparison salsa bachata merengue cha cha history",
+      "Latin dance music rhythm counting practice exercises beginner",
+      "Latin dance online course complete tutorial Udemy YouTube beginner",
+      "Latin dance history culture social dancing community clubs practice",
+      "Latin dance practice tips common mistakes beginner improvement community"
+    ]
+  },
+  "resources": [
+    {
+      "title": "Salsa Dancing Beginner Basics Tutorial Video",
+      "url": "https://www.youtube.com/watch?v=jpIJMKjxkQ0",
+      "source": "YouTube",
+      "type": "video",
+      "description": "Complete beginner salsa steps and turns tutorial - no partner needed",
+      "quality_signals": {
+        "views": 2500000,
+        "publish_date": "2020",
+        "author": "Salsa Dance Academy",
+        "estimated_duration": "25 minutes",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["salsa basics", "basic steps", "turns", "solo practice"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "5 EASY Latin DANCE STEPS You NEED [STEP BY STEP]",
+      "url": "https://www.youtube.com/watch?v=uw-cKzCdgwA",
+      "source": "YouTube",
+      "type": "video",
+      "description": "Perfect introduction to 5 essential Latin dance steps for beginners",
+      "quality_signals": {
+        "views": 1800000,
+        "publish_date": "2023",
+        "author": "Dance Tutorials",
+        "estimated_duration": "20 minutes",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["latin dance basics", "step patterns", "multiple styles"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Top 5 Latin Dances For Beginners | #1 Best Dance Guide",
+      "url": "https://passada.com.au/top-5-latin-dances-for-beginners-dance-classes-australia/",
+      "source": "Passada Dance Studio",
+      "type": "article",
+      "description": "Comprehensive guide to the most popular Latin dances for beginners: Salsa, Bachata, Kizomba, Zouk and Reggaeton",
+      "quality_signals": {
+        "views": 45000,
+        "publish_date": "2024",
+        "author": "Passada Dance Studio",
+        "estimated_duration": "10 minutes read",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["dance styles overview", "beginner recommendations", "difficulty levels"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Bachata Vs Salsa: 7 Key Differences In Origins, Music And...",
+      "url": "https://callehabana.es/en/bachata-vs-salsa/",
+      "source": "Calle Habana",
+      "type": "article",
+      "description": "Detailed comparison of salsa and bachata covering origins, music, movements and cultural context",
+      "quality_signals": {
+        "views": 28000,
+        "publish_date": "2023",
+        "author": "Calle Habana Dance School",
+        "estimated_duration": "15 minutes read",
+        "technical_depth": "intermediate",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["salsa vs bachata", "dance comparison", "cultural differences", "rhythm patterns"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Rhythm exercises for salsa",
+      "url": "https://www.youtube.com/watch?v=xG7H6eaufmg",
+      "source": "YouTube",
+      "type": "video",
+      "description": "Essential rhythm exercises for dancers who think they have no rhythm",
+      "quality_signals": {
+        "views": 850000,
+        "publish_date": "2024",
+        "author": "Salsa Rhythm Coach",
+        "estimated_duration": "12 minutes",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["rhythm training", "counting beats", "musicality", "timing exercises"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "How to Count Music for Dance for Absolute Beginners",
+      "url": "https://www.youtube.com/watch?v=IDNElGJMC4U",
+      "source": "YouTube",
+      "type": "video",
+      "description": "Fundamental guide to counting music in 4/8 beats for any dance style",
+      "quality_signals": {
+        "views": 1200000,
+        "publish_date": "2021",
+        "author": "Dance Basics",
+        "estimated_duration": "18 minutes",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["music counting", "beat structure", "tempo", "musical foundation"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Salsa 101: An Introduction to Salsa Dancing for Beginners",
+      "url": "https://www.youtube.com/playlist?list=PLQ5DMKANKXKdBOBJmVKnEvoKXRYWCWgFR",
+      "source": "YouTube",
+      "type": "video_playlist",
+      "description": "Complete beginner salsa playlist covering everything needed to start dancing",
+      "quality_signals": {
+        "views": 3200000,
+        "publish_date": "2022",
+        "author": "Salsa Dance Academy",
+        "estimated_duration": "2 hours total",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["salsa fundamentals", "partner work", "turns", "musicality"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Latin Dance History",
+      "url": "https://www.latinballet.com/dance-history-1",
+      "source": "Latin Ballet",
+      "type": "article",
+      "description": "Rich historical context of Latin dance from cultural origins to modern forms",
+      "quality_signals": {
+        "views": 15000,
+        "publish_date": "2023",
+        "author": "Latin Ballet Company",
+        "estimated_duration": "20 minutes read",
+        "technical_depth": "intermediate",
+        "has_code_examples": false,
+        "is_official": true
+      },
+      "key_topics": ["dance history", "cultural origins", "social context", "evolution"],
+      "recommended_for": "intermediate"
+    },
+    {
+      "title": "5 Common Mistakes Beginners Make in Latin Dance (And...)",
+      "url": "https://www.mondans.com/5-common-mistakes-beginners-make-in-latin-dance-and-how-to-fix-them",
+      "source": "Mondans",
+      "type": "article",
+      "description": "Essential guide to avoiding common beginner mistakes and improving technique",
+      "quality_signals": {
+        "views": 12000,
+        "publish_date": "2024",
+        "author": "Professional Dance Instructors",
+        "estimated_duration": "12 minutes read",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["common mistakes", "posture", "timing", "footwork", "technique tips"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "How to improve without a dance partner...",
+      "url": "https://www.youtube.com/watch?v=P16i0EVXdt8",
+      "source": "YouTube",
+      "type": "video",
+      "description": "Practical advice for practicing and improving Latin dance skills solo",
+      "quality_signals": {
+        "views": 950000,
+        "publish_date": "2019",
+        "author": "Salsa Solo Practice",
+        "estimated_duration": "15 minutes",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["solo practice", "shadow dancing", "footwork drills", "musicality training"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Learn Salsa Dancing - Beginners Level, Complete Course",
+      "url": "https://www.udemy.com/course/learn-salsa-dancing-beginners-level-complete-course/",
+      "source": "Udemy",
+      "type": "course",
+      "description": "Comprehensive online course covering fundamental salsa techniques",
+      "quality_signals": {
+        "views": 50000,
+        "publish_date": "2023",
+        "author": "Udemy Instructor",
+        "estimated_duration": "8 hours",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["salsa fundamentals", "complete curriculum", "structured learning"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Latin Dances List: 27 Popular Styles, Names & History",
+      "url": "https://www.danceus.org/latin-dance/",
+      "source": "DanceUS",
+      "type": "article",
+      "description": "Comprehensive overview of 27 Latin dance styles with history and videos",
+      "quality_signals": {
+        "views": 25000,
+        "publish_date": "2024",
+        "author": "DanceUS Community",
+        "estimated_duration": "25 minutes read",
+        "technical_depth": "intermediate",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["dance styles encyclopedia", "history", "regional variations", "cultural context"],
+      "recommended_for": "intermediate"
+    }
+  ]
+}

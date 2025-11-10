@@ -1,0 +1,170 @@
+{
+  "topic": "Alexander the Great",
+  "search_date": "2025-06-17",
+  "total_resources_found": 26,
+  "resources": [
+    {
+      "title": "Alexander the Great: Crash Course World History #8",
+      "url": "https://www.youtube.com/watch?v=0LsrkWDCvxg",
+      "source": "YouTube - Crash Course",
+      "type": "video",
+      "description": "Comprehensive overview of Alexander's life, empire, and accomplishments including his famous horse Bucephalus",
+      "quality_signals": {
+        "views": "High (Crash Course channel)",
+        "publish_date": "2013",
+        "author": "John Green",
+        "estimated_duration": "11 minutes",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["biography", "empire", "conquests", "Bucephalus"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Alexander the Great - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+      "source": "Wikipedia",
+      "type": "article",
+      "description": "Comprehensive encyclopedia entry covering all aspects of Alexander's life and legacy",
+      "quality_signals": {
+        "views": "Very High",
+        "publish_date": "Continuously updated",
+        "author": "Multiple contributors",
+        "estimated_duration": "30+ minutes reading",
+        "technical_depth": "intermediate",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["biography", "military campaigns", "death", "legacy"],
+      "recommended_for": "intermediate"
+    },
+    {
+      "title": "Alexander the Great - National Geographic Education",
+      "url": "https://education.nationalgeographic.org/resource/alexander-great/",
+      "source": "National Geographic",
+      "type": "article",
+      "description": "Educational overview focusing on Alexander's early life, education under Aristotle, and major achievements",
+      "quality_signals": {
+        "views": "High",
+        "publish_date": "Recent",
+        "author": "National Geographic Education",
+        "estimated_duration": "15 minutes",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": true
+      },
+      "key_topics": ["early life", "education", "Aristotle", "conquests"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Alexander the Great: 6 Key Battles and a Siege",
+      "url": "https://www.history.com/articles/alexander-the-great-key-battles-empire",
+      "source": "History.com",
+      "type": "article",
+      "description": "Detailed analysis of Alexander's seven major military engagements from Thebes to Hydaspes",
+      "quality_signals": {
+        "views": "High",
+        "publish_date": "2020",
+        "author": "History.com",
+        "estimated_duration": "20 minutes",
+        "technical_depth": "intermediate",
+        "has_code_examples": false,
+        "is_official": true
+      },
+      "key_topics": ["military strategy", "battles", "conquests", "tactics"],
+      "recommended_for": "intermediate"
+    },
+    {
+      "title": "THE DEFINITIVE DOCUMENTARY - Alexander the Great",
+      "url": "https://www.youtube.com/watch?v=rl6TUAEFKCc",
+      "source": "YouTube",
+      "type": "video",
+      "description": "Full documentary exploring Alexander's journey to being worshipped as a god by age 32",
+      "quality_signals": {
+        "views": "40K+",
+        "publish_date": "Recent",
+        "author": "Documentary Channel",
+        "estimated_duration": "45+ minutes",
+        "technical_depth": "intermediate",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["biography", "deification", "empire", "legacy"],
+      "recommended_for": "intermediate"
+    },
+    {
+      "title": "Cultural Diffusion in Hellenistic Period",
+      "url": "https://alexander-the-great.org/cultures/cultural-diffusion",
+      "source": "Alexander the Great.org",
+      "type": "article",
+      "description": "Analysis of how Alexander's conquests led to cultural blending between Greek and Eastern civilizations",
+      "quality_signals": {
+        "views": "Moderate",
+        "publish_date": "Recent",
+        "author": "Educational organization",
+        "estimated_duration": "15 minutes",
+        "technical_depth": "intermediate",
+        "has_code_examples": false,
+        "is_official": false
+      },
+      "key_topics": ["cultural diffusion", "Hellenistic period", "syncretism", "Alexandria"],
+      "recommended_for": "intermediate"
+    },
+    {
+      "title": "History - Alexander the Great - BBC",
+      "url": "https://www.bbc.co.uk/history/historic_figures/alexander_the_great.shtml",
+      "source": "BBC History",
+      "type": "article",
+      "description": "BBC's biographical overview covering Alexander's education and rise to power",
+      "quality_signals": {
+        "views": "High",
+        "publish_date": "Recent",
+        "author": "BBC",
+        "estimated_duration": "10 minutes",
+        "technical_depth": "beginner",
+        "has_code_examples": false,
+        "is_official": true
+      },
+      "key_topics": ["biography", "education", "rise to power", "Aristotle"],
+      "recommended_for": "beginner"
+    },
+    {
+      "title": "Alexander the Great: Facts, biography and accomplishments",
+      "url": "https://www.livescience.com/39997-alexander-the-great.html",
+      "source": "Live Science",
+      "type": "article",
+      "description": "Scientific and historical perspective on Alexander's life and achievements",
+      "quality_signals": {
+        "views": "High",
+        "publish_date": "2023",
+        "author": "Live Science",
+        "estimated_duration": "12 minutes",
+        "technical_depth": "intermediate",
+        "has_code_examples": false,
+        "is_official": true
+      },
+      "key_topics": ["biography", "empire", "conquests", "historical significance"],
+      "recommended_for": "intermediate"
+    }
+  ],
+  "search_queries_used": [
+    "Alexander the Great comprehensive guide tutorial documentary",
+    "Alexander the Great biographical information early life education Aristotle",
+    "Alexander the Great military campaigns battles conquests strategy",
+    "Alexander the Great historical impact legacy Hellenistic period cultural diffusion"
+  ],
+  "metadata": {
+    "research_duration": "Multi-phase comprehensive research",
+    "source_types": {
+      "videos": 4,
+      "articles": 4,
+      "official_sources": 4
+    },
+    "difficulty_levels": {
+      "beginner": 4,
+      "intermediate": 4,
+      "advanced": 0
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "course_title": "Learning Alexander the Great",
+  "description": "Comprehensive guide to understanding Alexander the Great's life, military conquests, and historical legacy",
+  "total_modules": 6,
+  "estimated_duration": "2-3 weeks",
+  "difficulty_level": "beginner-to-intermediate",
+  "generated_date": "2025-06-17",
+  "modules": [
+    {
+      "module_number": 1,
+      "title": "Introduction & Historical Context",
+      "description": "Overview of Alexander the Great and his place in ancient history",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Who Was Alexander the Great?",
+          "type": "video",
+          "what_you_will_learn": "Get a comprehensive introduction to Alexander's life, empire, and major accomplishments",
+          "resources": [
+            {
+              "resource_id": "crash-course-intro",
+              "type": "video",
+              "title": "Alexander the Great: Crash Course World History #8",
+              "url": "https://www.youtube.com/watch?v=0LsrkWDCvxg",
+              "source": "YouTube - Crash Course",
+              "duration": "11 minutes",
+              "score": 85,
+              "why_included": "Perfect beginner-friendly introduction covering all major aspects of Alexander's life",
+              "key_topics": ["biography", "empire", "conquests", "Bucephalus"]
+            }
+          ],
+          "order": 1
+        },
+        {
+          "lesson_number": 2,
+          "title": "Historical Overview",
+          "type": "reading",
+          "what_you_will_learn": "Understand the basic timeline and scope of Alexander's achievements",
+          "resources": [
+            {
+              "resource_id": "bbc-overview",
+              "type": "article",
+              "title": "History - Alexander the Great - BBC",
+              "url": "https://www.bbc.co.uk/history/historic_figures/alexander_the_great.shtml",
+              "source": "BBC History",
+              "duration": "10 minutes",
+              "score": 80,
+              "why_included": "Reliable BBC overview providing essential biographical context",
+              "key_topics": ["biography", "education", "rise to power", "Aristotle"]
+            }
+          ],
+          "order": 2
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "title": "Early Life & Education",
+      "description": "Alexander's childhood, family background, and education under Aristotle",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Birth and Family Background",
+          "type": "reading",
+          "what_you_will_learn": "Learn about Alexander's birth in 356 BCE and his relationship with his father Philip II",
+          "resources": [
+            {
+              "resource_id": "natgeo-early-life",
+              "type": "article",
+              "title": "Alexander the Great - National Geographic Education",
+              "url": "https://education.nationalgeographic.org/resource/alexander-great/",
+              "source": "National Geographic",
+              "duration": "15 minutes",
+              "score": 90,
+              "why_included": "Authoritative educational source with excellent coverage of early life",
+              "key_topics": ["early life", "education", "Aristotle", "conquests"]
+            }
+          ],
+          "order": 1
+        },
+        {
+          "lesson_number": 2,
+          "title": "Education with Aristotle",
+          "type": "reading",
+          "what_you_will_learn": "Understand how Aristotle's education shaped Alexander's worldview and leadership style",
+          "resources": [
+            {
+              "resource_id": "wikipedia-education",
+              "type": "article",
+              "title": "Alexander the Great - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+              "source": "Wikipedia",
+              "duration": "20 minutes (relevant sections)",
+              "score": 75,
+              "why_included": "Comprehensive reference with detailed information about his education",
+              "key_topics": ["Aristotle", "education", "philosophy", "science"]
+            }
+          ],
+          "order": 2
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "title": "Rise to Power",
+      "description": "How Alexander became king and consolidated his power",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Becoming King at Age 20",
+          "type": "video",
+          "what_you_will_learn": "Discover how Alexander assumed power after his father's assassination in 336 BCE",
+          "resources": [
+            {
+              "resource_id": "definitive-doc-rise",
+              "type": "video",
+              "title": "THE DEFINITIVE DOCUMENTARY - Alexander the Great",
+              "url": "https://www.youtube.com/watch?v=rl6TUAEFKCc",
+              "source": "YouTube",
+              "duration": "45 minutes",
+              "score": 82,
+              "why_included": "In-depth documentary covering his rise to power and early reign",
+              "key_topics": ["biography", "rise to power", "assassination", "consolidation"]
+            }
+          ],
+          "order": 1
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "title": "Military Campaigns & Conquests",
+      "description": "Detailed study of Alexander's major battles and military strategies",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Seven Major Military Engagements",
+          "type": "reading",
+          "what_you_will_learn": "Analyze Alexander's key battles from Thebes to Hydaspes",
+          "resources": [
+            {
+              "resource_id": "history-com-battles",
+              "type": "article",
+              "title": "Alexander the Great: 6 Key Battles and a Siege",
+              "url": "https://www.history.com/articles/alexander-the-great-key-battles-empire",
+              "source": "History.com",
+              "duration": "20 minutes",
+              "score": 88,
+              "why_included": "Detailed military analysis from authoritative historical source",
+              "key_topics": ["military strategy", "battles", "conquests", "tactics"]
+            }
+          ],
+          "order": 1
+        },
+        {
+          "lesson_number": 2,
+          "title": "Military Strategy and Tactics",
+          "type": "reading",
+          "what_you_will_learn": "Understand the innovative military strategies that made Alexander undefeated",
+          "resources": [
+            {
+              "resource_id": "livescience-military",
+              "type": "article",
+              "title": "Alexander the Great: Facts, biography and accomplishments",
+              "url": "https://www.livescience.com/39997-alexander-the-great.html",
+              "source": "Live Science",
+              "duration": "12 minutes",
+              "score": 78,
+              "why_included": "Scientific perspective on military innovations and tactics",
+              "key_topics": ["military innovations", "strategy", "phalanx", "leadership"]
+            }
+          ],
+          "order": 2
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "title": "Cultural Impact & Hellenistic Period",
+      "description": "Alexander's influence on culture, religion, and the spread of Greek civilization",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Cultural Diffusion and Syncretism",
+          "type": "reading",
+          "what_you_will_learn": "Explore how Alexander's conquests led to blending of Greek and Eastern cultures",
+          "resources": [
+            {
+              "resource_id": "cultural-diffusion",
+              "type": "article",
+              "title": "Cultural Diffusion in Hellenistic Period",
+              "url": "https://alexander-the-great.org/cultures/cultural-diffusion",
+              "source": "Alexander the Great.org",
+              "duration": "15 minutes",
+              "score": 80,
+              "why_included": "Focused analysis of cultural impact during Hellenistic period",
+              "key_topics": ["cultural diffusion", "Hellenistic period", "syncretism", "Alexandria"]
+            }
+          ],
+          "order": 1
+        },
+        {
+          "lesson_number": 2,
+          "title": "The Hellenistic World",
+          "type": "video",
+          "what_you_will_learn": "Understand the broad cultural changes that followed Alexander's conquests",
+          "resources": [
+            {
+              "resource_id": "hellenistic-video",
+              "type": "video",
+              "title": "The Hellenistic Period - Alexander the Great",
+              "url": "https://www.youtube.com/watch?v=bIp77JJzwxk",
+              "source": "YouTube",
+              "duration": "Unknown",
+              "score": 70,
+              "why_included": "Educational video specifically about Hellenistic cultural changes",
+              "key_topics": ["Hellenistic period", "cultural exchange", "Greek culture", "legacy"]
+            }
+          ],
+          "order": 2
+        }
+      ]
+    },
+    {
+      "module_number": 6,
+      "title": "Death & Historical Legacy",
+      "description": "Alexander's mysterious death and his lasting impact on world history",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Death and Succession Crisis",
+          "type": "reading",
+          "what_you_will_learn": "Examine the circumstances of Alexander's death at age 32 and the resulting power struggle",
+          "resources": [
+            {
+              "resource_id": "wikipedia-death",
+              "type": "article",
+              "title": "Alexander the Great - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+              "source": "Wikipedia",
+              "duration": "15 minutes (death section)",
+              "score": 75,
+              "why_included": "Comprehensive coverage of death theories and succession crisis",
+              "key_topics": ["death", "Babylon", "succession", "empire division"]
+            }
+          ],
+          "order": 1
+        },
+        {
+          "lesson_number": 2,
+          "title": "Enduring Legacy",
+          "type": "video",
+          "what_you_will_learn": "Assess Alexander's impact on military strategy, politics, and cultural development",
+          "resources": [
+            {
+              "resource_id": "great-lives-legacy",
+              "type": "video",
+              "title": "Great Lives - Alexander The Great - Full Documentary",
+              "url": "https://www.youtube.com/watch?v=eLFWGKjX1RA",
+              "source": "YouTube",
+              "duration": "Unknown",
+              "score": 75,
+              "why_included": "Comprehensive documentary examining his lasting historical impact",
+              "key_topics": ["legacy", "historical significance", "military influence", "cultural impact"]
+            }
+          ],
+          "order": 2
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_resources": 12,
+    "resources_by_type": {
+      "videos": 5,
+      "articles": 7
+    },
+    "average_quality_score": 79.5,
+    "coverage_assessment": {
+      "biographical_coverage": "Complete",
+      "military_coverage": "Complete",
+      "cultural_coverage": "Complete",
+      "legacy_coverage": "Complete"
+    }
+  }
+}

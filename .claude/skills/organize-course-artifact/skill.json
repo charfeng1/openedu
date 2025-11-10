@@ -1,0 +1,12 @@
+{
+  "name": "organize-course-artifact",
+  "version": "1.0.0",
+  "description": "Transform raw research into structured, ranked course curricula with quality filtering",
+  "author": "Prometheus Team",
+  "tags": ["organization", "ranking", "curriculum-design"],
+  "tools_required": [
+    "Read",
+    "Write",
+    "Edit"
+  ]
+}
