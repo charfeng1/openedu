@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+
+# Agent data and workspaces
+data/
+workspace/
