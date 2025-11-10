@@ -90,8 +90,20 @@ def _build_options(series_id: str) -> ClaudeAgentOptions:
                 },
             },
         },
-        allowed_tools=[],
-        disallowed_tools=[],
+        allowed_tools=[
+            "Skill",  # enable skills
+            "mcp__firecrawl",
+            "mcp__context7",
+            "mcp__web-search-prime",
+            "WebFetch",
+            "Read",
+            "Write",
+            "Edit",
+            "Task",
+            "TodoWrite",
+            "Bash",
+        ],
+        disallowed_tools=["WebSearch"],
         system_prompt=(
             "You are OpenEDU Agent, the educational knowledge curator. "
             "Gather, organize, and explain learning resources. "
