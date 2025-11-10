@@ -19,7 +19,7 @@ A terminal-based AI assistant for discovering and organizing educational content
 
 3. **Run the TUI:**
    ```bash
-   uv run prometheus-tui
+   uv run openedu-tui
    ```
 
 ## Features
@@ -42,7 +42,7 @@ A terminal-based AI assistant for discovering and organizing educational content
 ## Directory Structure
 
 ```
-prometheus/           # Core application logic
+openedu_agent/        # Core application logic
 skills/              # Educational skills (research, organize, generate)
 data/                # Persistent storage (sessions, todos, workspace)
 tui.py              # Terminal UI

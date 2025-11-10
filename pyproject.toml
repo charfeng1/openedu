@@ -19,7 +19,7 @@ openedu-tui = "tui:main"
 openedu-cli = "cli:run"
 
 [tool.hatch.build.targets.wheel]
-packages = ["prometheus"]
+packages = ["openedu_agent"]
 
 [build-system]
 requires = ["hatchling"]

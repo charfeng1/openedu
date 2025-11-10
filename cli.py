@@ -21,8 +21,8 @@ from rich.table import Table
 from rich.text import Text
 from rich.layout import Layout
 
-from prometheus.agent import agent_event_stream
-from prometheus import storage
+from openedu_agent.agent import agent_event_stream
+from openedu_agent import storage
 from claude_agent_sdk import ClaudeSDKClient
 
 

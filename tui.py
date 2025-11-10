@@ -20,8 +20,8 @@ from rich.console import RenderableType
 from rich.text import Text
 from rich.panel import Panel
 
-from prometheus.agent import agent_event_stream
-from prometheus import storage
+from openedu_agent.agent import agent_event_stream
+from openedu_agent import storage
 from claude_agent_sdk import ClaudeSDKClient
 
 
@@ -807,7 +807,7 @@ class PrometheusApp(App):
 
 async def agent_event_stream_with_client(tui_app, series_id: str, session_id: str, user_message: str):
     """Modified version that keeps client alive for interruption and multi-round conversations"""
-    from prometheus.agent import _build_options
+    from openedu_agent.agent import _build_options
     from claude_agent_sdk import ClaudeSDKClient
     from claude_agent_sdk.types import (
         AssistantMessage,
@@ -816,7 +816,7 @@ async def agent_event_stream_with_client(tui_app, series_id: str, session_id: st
         ToolResultBlock,
         SystemMessage,
     )
-    from prometheus import storage
+    from openedu_agent import storage
 
     # Check if we already have a client for this session
     if not hasattr(tui_app, '_session_client') or tui_app._session_client is None:
