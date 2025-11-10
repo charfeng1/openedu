@@ -1,0 +1,12 @@
+{
+  "name": "generate-website",
+  "version": "1.0.0",
+  "description": "Generate beautiful, interactive learning websites from structured curricula following OpenEDU design",
+  "author": "Prometheus Team",
+  "tags": ["website-generation", "html", "course-delivery"],
+  "tools_required": [
+    "Read",
+    "Write",
+    "Bash"
+  ]
+}
