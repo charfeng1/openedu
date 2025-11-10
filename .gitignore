@@ -8,3 +8,6 @@ __pycache__/
 # Agent data and workspaces
 data/
 workspace/
+
+# Environment variables and secrets
+.env
