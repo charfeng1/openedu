@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import asyncio
 from datetime import datetime
-from typing import List
+from typing import Dict, List
 
 from textual.app import App, ComposeResult
 from textual.containers import Container, Vertical, Horizontal, VerticalScroll
@@ -18,31 +18,60 @@ from textual.screen import ModalScreen
 from rich.markdown import Markdown
 from rich.console import RenderableType
 from rich.text import Text
+from rich.panel import Panel
 
 from prometheus.agent import agent_event_stream
 from prometheus import storage
 from claude_agent_sdk import ClaudeSDKClient
 
 
+def summarize_tool_input(tool_name: str, tool_input) -> str:
+    if isinstance(tool_input, dict):
+        if tool_input.get("query"):
+            return f"Searching for `{tool_input['query']}`"
+        if tool_input.get("url"):
+            return f"Working on {tool_input['url']}"
+        if tool_input.get("path"):
+            return f"Operating on {tool_input['path']}"
+    return "Processing task with provided parameters."
+
+
+def summarize_tool_output(tool_name: str, output, is_error: bool) -> str:
+    if is_error:
+        return "Encountered an error while executing."
+    if isinstance(output, str):
+        trimmed = output.strip()
+        if len(trimmed) > 160:
+            trimmed = trimmed[:157] + "..."
+        return trimmed or "Completed successfully."
+    return "Completed successfully."
+
+
 class MessageWidget(Static):
     """A widget to display a single message"""
 
-    def __init__(self, role: str, content: str, **kwargs):
+    def __init__(self, role: str, content: str, meta: Dict | None = None, **kwargs):
         super().__init__(**kwargs)
         self.role = role
         self.content_text = content
-        # Add role-specific classes
+        self.meta = meta or {}
         if role == "assistant":
             self.add_class("assistant")
 
     def render(self) -> RenderableType:
         if self.role == "user":
             return f"[bold cyan]You:[/bold cyan] {self.content_text}"
-        elif self.role == "assistant":
-            # Render markdown for assistant responses
+        if self.role == "assistant":
             return Markdown(f"**OpenEDU Agent:** {self.content_text}")
-        else:
-            return f"[dim]{self.content_text}[/dim]"
+        if self.role == "tool":
+            tool_name = self.meta.get("tool_name", "Tool")
+            status = self.meta.get("status", "RUNNING")
+            status_icon = {"RUNNING": "🔧", "DONE": "✅", "FAILED": "❌"}.get(status, "🔧")
+            border_style = {"RUNNING": "yellow", "DONE": "green", "FAILED": "red"}.get(status, "yellow")
+            title = f"{status_icon} {tool_name}"
+            body = Markdown(self.content_text) if self.content_text else Text("(no details)")
+            return Panel(body, title=title, border_style=border_style)
+        return f"[dim]{self.content_text}[/dim]"
 
 
 class TodoBar(Static):
@@ -125,9 +154,9 @@ class MessagesContainer(Vertical):
 
     can_focus = True
 
-    def add_message(self, role: str, content: str) -> MessageWidget:
+    def add_message(self, role: str, content: str, meta: Dict | None = None) -> MessageWidget:
         """Add a new message and return the widget"""
-        widget = MessageWidget(role, content)
+        widget = MessageWidget(role, content, meta=meta)
         self.mount(widget)
         self.scroll_end(animate=False)
         return widget
@@ -710,7 +739,7 @@ class PrometheusApp(App):
 
     async def _stream_response(self, message: str, messages_container: MessagesContainer, todo_bar: TodoBar):
         accumulated_text = ""
-        active_tools = {}
+        active_tools: Dict[str, MessageWidget] = {}
         first_content = True
 
         try:
@@ -737,39 +766,24 @@ class PrometheusApp(App):
                     tool_name = event.get("name", "unknown")
                     tool_use_id = event.get("tool_use_id", "")
                     tool_input = event.get("input", {})
-
-                    # Create a unique marker using HTML comments (invisible in rendered Markdown)
-                    marker = f"<!--TOOL_{tool_use_id}-->"
-
-                    # Store tool info with the marker
-                    active_tools[tool_use_id] = {
-                        "name": tool_name,
-                        "marker": marker
-                    }
-
-                    # Shorten tool name for display
-                    display_name = tool_name.replace("mcp__", "").replace("__", ":")
-                    if len(display_name) > 30:
-                        display_name = display_name[:27] + "..."
-
-                    # Add tool with invisible HTML comment marker
-                    accumulated_text += f"\n\n🔧 {marker}[RUNNING] `{display_name}`\n"
-                    messages_container.update_last_message(accumulated_text)
+                    summary = summarize_tool_input(tool_name, tool_input)
+                    widget = messages_container.add_message(
+                        "tool",
+                        summary,
+                        meta={"tool_name": tool_name.replace("mcp__", "").replace("__", ":"), "status": "RUNNING"},
+                    )
+                    active_tools[tool_use_id] = widget
 
                 elif event["type"] == "tool_result":
                     tool_use_id = event.get("tool_use_id", "")
-                    tool_info = active_tools.get(tool_use_id, {})
-                    marker = tool_info.get("marker", f"<!--TOOL_{tool_use_id}-->")
+                    widget = active_tools.get(tool_use_id)
                     is_error = event.get("is_error", False)
-
-                    # Replace the marker+status with the final status
-                    if is_error:
-                        accumulated_text = accumulated_text.replace(f"{marker}[RUNNING]", "[FAILED] ❌")
-                    else:
-                        accumulated_text = accumulated_text.replace(f"{marker}[RUNNING]", "[DONE] ✅")
-
-                    messages_container.update_last_message(accumulated_text)
-                    active_tools.pop(tool_use_id, None)
+                    summary = summarize_tool_output(event.get("name"), event.get("output"), is_error)
+                    if widget:
+                        widget.meta["status"] = "FAILED" if is_error else "DONE"
+                        widget.content_text = summary
+                        widget.refresh(layout=True)
+                        active_tools.pop(tool_use_id, None)
 
                 elif event["type"] == "todos":
                     todos = event.get("todos", [])
