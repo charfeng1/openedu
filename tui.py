@@ -655,14 +655,15 @@ class PrometheusApp(App):
         messages_container = self.query_one("#messages-container", MessagesContainer)
         messages_container.add_message("user", message)
 
-        # Update status to working
-        self.set_status_working()
-
         todo_bar = self.query_one("#todo-bar", TodoBar)
         existing_todos = storage.load_todos(self.current_series_id, self.current_session_id)
         todo_bar.update_todos(existing_todos)
 
         messages_container.add_message("assistant", "_Thinking_")
+
+        # Update status to working AFTER creating assistant message
+        self.set_status_working()
+
         self.loading_task = asyncio.create_task(self.animate_loading(messages_container))
 
         # Launch streaming so UI stays responsive
