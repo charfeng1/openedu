@@ -610,23 +610,32 @@ class PrometheusApp(App):
                     self.loading_task.cancel()
                     self.loading_task = None
 
-                # Add a system message indicating interruption
+                # Update the existing assistant message to show interruption
                 messages_container = self.query_one("#messages-container", MessagesContainer)
-                messages_container.add_message(
-                    "system",
-                    "⏸️ Stream interrupted. Session state is preserved. Continue when ready."
-                )
+                if messages_container.children:
+                    last_msg = messages_container.children[-1]
+                    if isinstance(last_msg, MessageWidget) and last_msg.role == "assistant":
+                        last_msg.content_text += "\n\n⏸️ Stream interrupted. Session state is preserved. Continue when ready."
+                        last_msg.update()
 
                 # Stop the streaming state but keep client for resume
                 self.is_streaming = False
+                self.set_status_ready()
 
             except Exception as e:
-                # Fallback if interrupt fails
+                # Fallback if interrupt fails - update existing message instead
                 messages_container = self.query_one("#messages-container", MessagesContainer)
-                messages_container.add_message(
-                    "system",
-                    f"⚠️ Interrupt failed: {str(e)}. Session state preserved."
-                )
+                if messages_container.children:
+                    last_msg = messages_container.children[-1]
+                    if isinstance(last_msg, MessageWidget) and last_msg.role == "assistant":
+                        last_msg.content_text += f"\n\n⚠️ Interrupt failed: {str(e)}. Session state preserved."
+                        last_msg.update()
+                else:
+                    # Fallback to adding system message if no assistant message exists
+                    messages_container.add_message(
+                        "system",
+                        f"⚠️ Interrupt failed: {str(e)}. Session state preserved."
+                    )
 
     async def on_button_pressed(self, event: Button.Pressed) -> None:
         """Handle button press"""
